@@ -35,8 +35,13 @@ Risk4：Focus-On在预算上应该没有多大的问题，因为我们主要是�
 
 ##10. What similar apps exist on the market? (at least 5 apps)
 腾讯新闻
+
 天天快报
+
 网易新闻
+
 今日头条
+
 搜狐新闻
+
 CSDN
