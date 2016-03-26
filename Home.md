@@ -9,13 +9,13 @@
 
 ***
 
-#####[Short description of the app](https://github.com/Fo-cus-On/Focus-On/wiki/Description-of-the-app)
+#####[Short Description Of The App](https://github.com/Fo-cus-On/Focus-On/wiki/Description-of-the-app)
 #####[Idea Proposal](https://github.com/Fo-cus-On/Focus-On/wiki/Idea-Proposal)
 #####[Product Backlog](https://github.com/Fo-cus-On/Focus-On/wiki/Product-Backlog)
 #####[Architecture & Design](https://github.com/Fo-cus-On/Focus-On/wiki/Architecture-&Design)
-#####[Sprint goal](http://)
-#####[Scrum meeting 1](http://)
+#####[Sprint Goal](http://)
+#####[Scrum Meeting 1](http://)
 #####[Sprint Planing 1](http://)
-#####[Decompose each story into tasks 1](http://)
-#####[Assign the tasks to dev 1](http://)
+#####[Decompose Each Story Into Tasks 1](http://)
+#####[Assign The Tasks To Dev 1](http://)
 #####[Demo & Retrospectives 1](http://)
