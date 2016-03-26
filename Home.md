@@ -17,4 +17,5 @@
 #####[Sprint goal](http://)
 #####[Sprint Planing 1](http://)
 #####[Decompose each story into tasks 1](http://)
+#####[Assign the tasks to dev 1](http://)
 #####[Demo & Retrospectives 1](http://)
