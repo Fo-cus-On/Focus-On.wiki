@@ -21,5 +21,5 @@
 ###[Idea Proposal](https://github.com/Fo-cus-On/Focus-On/wiki/Idea-Proposal)
 ###[Product Backlog](https://github.com/Fo-cus-On/Focus-On/wiki/Product-Backlog)
 ###[Scrum Meeting 1](http://github.com/Fo-cus-On/Focus-On/wiki/Scrum-Meeting-1)
-###[Sprint1 Planing](http://)
+###[Sprint1 Planning](http://)
 ###[Demo & Retrospectives 1](https://github.com/Fo-cus-On/Focus-On/wiki/Demo-&-Retrospectives-1)
