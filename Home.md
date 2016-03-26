@@ -16,5 +16,5 @@ Team members
 #####[Product Backlog](http://)
 #####[Architecture &Design](http://)
 #####[Scrum meeting](http://)
-#####[Sprints](http://)
+#####[Sprint Planing1](http://)
 #####[Demo & Retrospectives](http://)
