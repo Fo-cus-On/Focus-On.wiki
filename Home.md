@@ -21,6 +21,6 @@
 * 2、数据访问层
 
 
-###[Scrum Meeting 1](http://)
+###[Scrum Meeting 1](http://github.com/Fo-cus-On/Focus-On/wiki/Scrum-Meeting-1)
 ###[Sprint1 Planing](http://)
 ###[Demo & Retrospectives 1](http://)
