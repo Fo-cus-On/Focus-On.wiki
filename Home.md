@@ -12,7 +12,7 @@
 #####[Short description of the app](https://github.com/Fo-cus-On/Focus-On/wiki/Description-of-the-app)
 #####[Idea Proposal](https://github.com/Fo-cus-On/Focus-On/wiki/Idea-Proposal)
 #####[Product Backlog](https://github.com/Fo-cus-On/Focus-On/wiki/Product-Backlog)
-#####[Architecture & Design](http://)
+#####[Architecture & Design](https://github.com/Fo-cus-On/Focus-On/wiki/Architecture-&Design)
 #####[Sprint goal](http://)
 #####[Scrum meeting 1](http://)
 #####[Sprint Planing 1](http://)
