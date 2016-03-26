@@ -3,11 +3,11 @@
 ###*Team ：Fo-cus-On团队*
 Team members
 
-     【Scrum  Master】**朱冰 email: 1114649306@qq.com**
+     【Scrum  Master】朱冰 email: 1114649306@qq.com
 
-     【Scrum  Master】**陈媛 email: 1002465196@qq.com**
+     【Scrum  Master】陈媛 email: 1002465196@qq.com
 
-     【Product Owner】**杨澈 email:  elaisses@163.com**
+     【Product Owner】杨澈 email:  elaisses@163.com
 
 
 
