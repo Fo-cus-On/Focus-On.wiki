@@ -26,13 +26,13 @@
 
 ○	Developer: YC
 
-○	Time: 1Hours
+○	Time: 1Hour
 
 **●	#T6**
 
 ○	Developer: YC
 
-○	Time: 1 Hours
+○	Time: 1 Hour
 
 **●	#T7**
 
@@ -74,7 +74,7 @@
 
 ○	Developer: CY
 
-○	Time: 1 Hours
+○	Time: 1 Hour
 
 **●	#T14**
 
@@ -92,7 +92,7 @@
 
 ○	Developer: ZB
 
-○	Time: 1 Hours
+○	Time: 1 Hour
 
 **●	#T17**
 
