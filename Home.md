@@ -13,6 +13,7 @@
 #####[Idea Proposal](https://github.com/Fo-cus-On/Focus-On/wiki/Idea-Proposal)
 #####[Product Backlog](https://github.com/Fo-cus-On/Focus-On/wiki/Product-Backlog)
 #####[Architecture & Design](https://github.com/Fo-cus-On/Focus-On/wiki/Architecture-&Design)
+#####[Sprint1 Planing](http://)
 #####[Sprint Goal](http://)
 #####[Scrum Meeting 1](http://)
 #####[Sprint Backlog 1](http://)
