@@ -10,7 +10,7 @@
 ***
 
 #####[Short description of the app](http://)
-#####[Idea Proposal](http://)
+#####[Idea Proposal](https://github.com/Fo-cus-On/Focus-On/wiki/Idea-Proposal)
 #####[Product Backlog](http://)
 #####[Architecture & Design](http://)
 #####[Sprint goal](http://)
