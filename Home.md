@@ -15,7 +15,7 @@
 #####[Architecture & Design](https://github.com/Fo-cus-On/Focus-On/wiki/Architecture-&Design)
 #####[Sprint Goal](http://)
 #####[Scrum Meeting 1](http://)
-#####[Sprint Planing 1](http://)
+#####[Sprint Backlog 1](http://)
 #####[Decompose Each Story Into Tasks 1](http://)
 #####[Assign The Tasks To Dev 1](http://)
 #####[Demo & Retrospectives 1](http://)
