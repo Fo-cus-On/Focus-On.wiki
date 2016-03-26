@@ -9,7 +9,7 @@
 
 ***
 
-#####[Short description of the app](http://)
+#####[Short description of the app](https://github.com/Fo-cus-On/Focus-On/wiki/Description-of-the-app)
 #####[Idea Proposal](https://github.com/Fo-cus-On/Focus-On/wiki/Idea-Proposal)
 #####[Product Backlog](https://github.com/Fo-cus-On/Focus-On/wiki/Product-Backlog)
 #####[Architecture & Design](http://)
