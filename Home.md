@@ -18,6 +18,8 @@
 * 1、界面层
 * 2、数据访问层
 
+***
+
 ###[Idea Proposal](https://github.com/Fo-cus-On/Focus-On/wiki/Idea-Proposal)
 ###[Product Backlog](https://github.com/Fo-cus-On/Focus-On/wiki/Product-Backlog)
 ###[Scrum Meeting 1](http://github.com/Fo-cus-On/Focus-On/wiki/Scrum-Meeting-1)
