@@ -27,4 +27,4 @@
 ###[Scrum Meeting 1](http://github.com/Fo-cus-On/Focus-On/wiki/Scrum-Meeting-1)
 ###[Sprint1 Planning](https://github.com/Fo-cus-On/Focus-On/wiki/Sprint1-Planning)
 ###[Demo & Retrospectives 1](https://github.com/Fo-cus-On/Focus-On/wiki/Demo-&-Retrospectives-1)
-###[App Comment](https://)
+###[App Comment Video 1](https://)
