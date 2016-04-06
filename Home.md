@@ -1,6 +1,6 @@
 ##**Welcome to the Focus-On wiki!**  
 
-###*Team ：Fo-cus-On团队*
+####*Team ：Fo-cus-On团队*
 
 *Team members:*
 *      【Scrum  Master】  朱冰 email: 1114649306@qq.com
@@ -9,17 +9,17 @@
 
 ***
 
-###Short Description Of The App
+####Short Description Of The App
 
  作为学生党，我们常常忙于课业，疏于对时事的关注。但是我们身处信息时代，及时获得最新的时事信息对于我们是很必要的。因此，我们有了这个app的设计灵感，希望能通过这个app，优化我们的时间安排，使我们在关注时事的同时，也可以学到知识。
 
 ***
 
-###[Idea Proposal](https://github.com/Fo-cus-On/Focus-On/wiki/Idea-Proposal)
+####[Idea Proposal](https://github.com/Fo-cus-On/Focus-On/wiki/Idea-Proposal)
 
 ***
 
-###Architecture & Design
+####Architecture & Design
 
 * 1、界面层
 * 2、数据访问层
@@ -27,23 +27,23 @@
 
 ***
 
-###[Product Backlog](https://github.com/Fo-cus-On/Focus-On/wiki/Product-Backlog)
+####[Product Backlog](https://github.com/Fo-cus-On/Focus-On/wiki/Product-Backlog)
 
 
 ***
 
-###[Scrum Meeting 1](http://github.com/Fo-cus-On/Focus-On/wiki/Scrum-Meeting-1)
+####[Scrum Meeting 1](http://github.com/Fo-cus-On/Focus-On/wiki/Scrum-Meeting-1)
 
 ***
 
-###[Sprint1 Planning](https://github.com/Fo-cus-On/Focus-On/wiki/Sprint1-Planning)
+####[Sprint1 Planning](https://github.com/Fo-cus-On/Focus-On/wiki/Sprint1-Planning)
 
 ***
 
-###[Demo & Retrospectives 1](https://github.com/Fo-cus-On/Focus-On/wiki/Demo-&-Retrospectives-1)
+####[Demo & Retrospectives 1](https://github.com/Fo-cus-On/Focus-On/wiki/Demo-&-Retrospectives-1)
 
 ***
 
-###App Comment Video 1
+####App Comment Video 1
 
 * CLICK ME → http://share.weiyun.com/1594977efdb07d514c92eb8ac377fcb2
