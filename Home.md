@@ -40,6 +40,10 @@
 
 ***
 
+####[Sprint2 Planning](https://github.com/Fo-cus-On/Focus-On/wiki/Sprint2-Planning)
+
+***
+
 ####[Demo & Retrospectives 1](https://github.com/Fo-cus-On/Focus-On/wiki/Demo-&-Retrospectives-1)
 
 ***
