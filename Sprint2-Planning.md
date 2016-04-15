@@ -4,7 +4,7 @@
 |1|2016-03-28|20|2016-04-16| 1.首页功能完善<br>2.实现消息功能<br>3.完善我功能<br>4.登录识别<br>5.实现连接服务器上的数据库<br>
 6.测试完善app|
 
-###**Decompose Each Story Into Tasks **
+###**Decompose Each Story Into Tasks**
 
 
 #####•首页
@@ -42,7 +42,7 @@ T7：实现连接服务器上面的数据库
 T8：连接手机进行测试
 
 
-###**Assign The Tasks To Dev **
+###**Assign The Tasks To Dev**
 
 ● #T1
 
@@ -54,21 +54,21 @@ T8：连接手机进行测试
 
 ○ Developer: CY
 
-○ Time: 5 hour
+○ Time: 2 day
 
 
 ● #T3
 
 ○ Developer: YC
 
-○ Time: 5 hour
+○ Time: 1 day
 
 
 ● #T4
 
 ○ Developer: ZB
 
-○ Time: 5 hour
+○ Time: 1 day
 
 
 ● #T5
@@ -82,8 +82,7 @@ T8：连接手机进行测试
 
 ○ Developer: CY
 
-○ Time: 5 hour
-
+○ Time: 1 day
 
 ● #T7
 
