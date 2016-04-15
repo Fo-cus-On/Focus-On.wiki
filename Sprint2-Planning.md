@@ -52,7 +52,7 @@ T17：在sprint1时暂时实现在本地建立数据库，将数据存入本地�
 
 T18：在sprint2时实现连接服务器上面的数据库
 
-
+Assign The Tasks To Dev 1
 ● #T1
 
 ○ Developer: CY
