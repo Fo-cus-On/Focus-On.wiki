@@ -35,16 +35,14 @@
 ####[Scrum Meeting 1](http://github.com/Fo-cus-On/Focus-On/wiki/Scrum-Meeting-1)
 
 ***
+####Sprint
+#####[Sprint1 Planning](https://github.com/Fo-cus-On/Focus-On/wiki/Sprint1-Planning)
 
-####[Sprint1 Planning](https://github.com/Fo-cus-On/Focus-On/wiki/Sprint1-Planning)
-
-***
-
-####[Sprint2 Planning](https://github.com/Fo-cus-On/Focus-On/wiki/Sprint2-Planning)
+#####[Sprint2 Planning](https://github.com/Fo-cus-On/Focus-On/wiki/Sprint2-Planning)
 
 ***
-
-####[Demo & Retrospectives 1](https://github.com/Fo-cus-On/Focus-On/wiki/Demo-&-Retrospectives-1)
+####Demo
+#####[Demo & Retrospectives 1](https://github.com/Fo-cus-On/Focus-On/wiki/Demo-&-Retrospectives-1)
 
 ***
 
