@@ -87,7 +87,7 @@ T8：连接手机进行测试
 
 ○ Developer: YC
 
-○ Time: 7day
+○ Time: 2 day
 
 ● #T8
 
