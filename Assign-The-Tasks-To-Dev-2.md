@@ -1,32 +1,20 @@
-**●	#T1**
-
-○	Developer: CY
-
-○	Time: 6 Hours
-
-**●	#T2**
-
-○	Developer: CY
-
-○	Time: 6 Hours
-
 **●	#T3**
 
 ○	Developer: CY
 
-○	Time: 
+○	Time: 5 Hours
 
 **●	#T4**
 
 ○	Developer: CY
 
-○	Time: 
+○	Time: 2 Days
 
 **●	#T5**
 
 ○	Developer: YC
 
-○	Time: 6 Hours but unfinished completely
+○	Time: 16 Hours but unfinished completely
 
 **●	#T6**
 
@@ -44,7 +32,7 @@
 
 ○	Developer: YC
 
-○	Time: 
+○	Time: 26 Hours but unfinished completely
 
 **●	#T9**
 
@@ -62,13 +50,13 @@
 
 ○	Developer: ZB
 
-○	Time: 
+○	Time: 1 Day
 
 **●	#T12**
 
 ○	Developer: ZB
 
-○	Time:
+○	Time: 5Hours
 
 **●	#T13**
 
@@ -80,7 +68,7 @@
 
 ○	Developer: CY
 
-○	Time: 
+○	Time: 1 Day
 
 **●	#T15**
 
@@ -104,4 +92,4 @@
 
 ○	Developer: YC
 
-○	Time: 24 Hours
+○	Time: 48 Hours
