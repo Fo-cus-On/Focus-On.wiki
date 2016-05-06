@@ -32,7 +32,7 @@
 
 ○	Developer: ZB
 
-○	Time: 5Hours
+○	Time: 5 Hours
 
 **●	#T14**
 
