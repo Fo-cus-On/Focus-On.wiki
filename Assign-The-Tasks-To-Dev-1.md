@@ -104,4 +104,4 @@
 
 ○	Developer: YC
 
-○	Time: 24 Hours
+○	Time: 
