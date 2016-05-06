@@ -16,35 +16,11 @@
 
 ○	Time: 16 Hours but unfinished completely
 
-**●	#T6**
-
-○	Developer: YC
-
-○	Time: 1 Hour
-
-**●	#T7**
-
-○	Developer: YC
-
-○	Time: 2 Hours
-
 **●	#T8**
 
 ○	Developer: YC
 
 ○	Time: 26 Hours but unfinished completely
-
-**●	#T9**
-
-○	Developer: ZB
-
-○	Time: 6 Hours
-
-**●	#T10**
-
-○	Developer: ZB
-
-○	Time: 4 Hours
 
 **●	#T11**
 
