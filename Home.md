@@ -36,6 +36,11 @@
 ####Scrum Meeting
 #####[Scrum Meeting 1](http://github.com/Fo-cus-On/Focus-On/wiki/Scrum-Meeting-1)
 
+#####[Scrum Meeting 1](http://github.com/Fo-cus-On/Focus-On/wiki/Scrum-Meeting-2)
+
+#####[Scrum Meeting 1](http://github.com/Fo-cus-On/Focus-On/wiki/Scrum-Meeting-3)
+
+
 ***
 ####Sprint
 #####[Sprint1 Planning](https://github.com/Fo-cus-On/Focus-On/wiki/Sprint1-Planning)
