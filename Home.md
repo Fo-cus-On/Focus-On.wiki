@@ -36,9 +36,9 @@
 ####Scrum Meeting
 #####[Scrum Meeting 1](http://github.com/Fo-cus-On/Focus-On/wiki/Scrum-Meeting-1)
 
-#####[Scrum Meeting 1](http://github.com/Fo-cus-On/Focus-On/wiki/Scrum-Meeting-2)
+#####[Scrum Meeting 2](http://github.com/Fo-cus-On/Focus-On/wiki/Scrum-Meeting-2)
 
-#####[Scrum Meeting 1](http://github.com/Fo-cus-On/Focus-On/wiki/Scrum-Meeting-3)
+#####[Scrum Meeting 3](http://github.com/Fo-cus-On/Focus-On/wiki/Scrum-Meeting-3)
 
 
 ***
