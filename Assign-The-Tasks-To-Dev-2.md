@@ -34,35 +34,11 @@
 
 ○	Time: 5Hours
 
-**●	#T13**
-
-○	Developer: CY
-
-○	Time: 4 Hour
-
 **●	#T14**
 
 ○	Developer: CY
 
 ○	Time: 1 Day
-
-**●	#T15**
-
-○	Developer: ZB
-
-○	Time: 6 Hours
-
-**●	#T16**
-
-○	Developer: ZB
-
-○	Time: 4 Hour
-
-**●	#T17**
-
-○	Developer: YC
-
-○	Time: 5 Hours
 
 **●	#T18**
 
