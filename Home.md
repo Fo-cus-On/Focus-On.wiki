@@ -51,4 +51,4 @@
 ####Demo
 #####[Demo & Retrospectives 1](https://github.com/Fo-cus-On/Focus-On/wiki/Demo-&-Retrospectives-1)
 
-- 解说视频：http://share.weiyun.com/1594977efdb07d514c92eb8ac377fcb2
+#####[Demo & Retrospectives 2](https://github.com/Fo-cus-On/Focus-On/wiki/Demo-&-Retrospectives-2)
