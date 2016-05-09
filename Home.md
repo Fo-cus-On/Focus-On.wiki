@@ -55,9 +55,9 @@
 ***
 
 ####Requirement Validation
-#####[Requirement Validation](https://github.com/Fo-cus-On/Focus-On/wiki/Demo-&-Retrospectives-1)
+#####[Requirement Validation](https://github.com/Fo-cus-On/Focus-On/wiki/Requirement-Validation)
 
 ***
 
 ####Requirement Validation
-#####[Requirement Validation](https://github.com/Fo-cus-On/Focus-On/wiki/Demo-&-Retrospectives-1)
+#####[Requirement Validation](https://github.com/Fo-cus-On/Focus-On/wiki/Requirement-Validation)
