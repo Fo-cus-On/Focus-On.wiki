@@ -24,12 +24,10 @@
 * 1、界面层
 * 2、数据访问层
 
-
 ***
 
 ####Product Backlog
 #####[Product Backlog](https://github.com/Fo-cus-On/Focus-On/wiki/Product-Backlog)
-
 
 ***
 
@@ -40,15 +38,26 @@
 
 #####[Scrum Meeting 3](http://github.com/Fo-cus-On/Focus-On/wiki/Scrum-Meeting-3)
 
-
 ***
+
 ####Sprint
 #####[Sprint1 Planning](https://github.com/Fo-cus-On/Focus-On/wiki/Sprint1-Planning)
 
 #####[Sprint2 Planning](https://github.com/Fo-cus-On/Focus-On/wiki/Sprint2-Planning)
 
 ***
+
 ####Demo
 #####[Demo & Retrospectives 1](https://github.com/Fo-cus-On/Focus-On/wiki/Demo-&-Retrospectives-1)
 
 #####[Demo & Retrospectives 2](https://github.com/Fo-cus-On/Focus-On/wiki/Demo-&-Retrospectives-2)
+
+***
+
+####Requirement Validation
+#####[Requirement Validation](https://github.com/Fo-cus-On/Focus-On/wiki/Demo-&-Retrospectives-1)
+
+***
+
+####Requirement Validation
+#####[Requirement Validation](https://github.com/Fo-cus-On/Focus-On/wiki/Demo-&-Retrospectives-1)
